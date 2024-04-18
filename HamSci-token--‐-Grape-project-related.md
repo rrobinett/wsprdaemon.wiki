@@ -18,7 +18,14 @@
 ##### After those variables are defined, the WD user must register this server with the GRAPE server by executing 'wdg p'.  This command needs to be run successfully only once after which automatic uploads to the GRAPE server are enabled.
 
 The token is actually the ssh password to your account on the PSWS server.
-When GRAPE_PSWS_ID=.... is set in your WD.conf file, you will be prompted for a password by ssh-copyid when it tries to load your public key on your account at the PSS server. Copy and past the token as your response to ssh-copyid
+When GRAPE_PSWS_ID=.... is set in your WD.conf file, you will be prompted for a password by ssh-copyid when it tries to load your public key on your account at the PSS server. Copy and past the token as your response to ssh-copyid.
+
+Don't add GRAPE_PSWS_TOKEN="blahblahblah" to your wsprdaemon.conf file.
+When a GRAPE_PSWS_ID="S000NNN_NNN" is defined WD will attempt an ssh auto login to that account on the PSWS server.  If that login fails, WD runs 'ssh-copyid ...' and you should be prompted by ssh-copyid to enter your ssh password of your account on the PSWS server.  Is copy/paste the ssh password (a 'token' in its account status page) from your PSWS account to the login session.  
+If you succeed in executing ssh-copyid, then WD can login and upload GRAPE data from your WD server to the PSWS server.
+
+You can check if auto login is working by executing the 'wdssp' alias.
 
 Source : https://groups.io/g/wsprdaemon/message/3319 Rob Robinett
 Source : https://github.com/rrobinett/wsprdaemon/blob/master/wd_template.conf
+Source : https://groups.io/g/wsprdaemon/message/3301 Rob Robinett
