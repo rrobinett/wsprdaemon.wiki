@@ -15,12 +15,10 @@
                                                     ### SITE_ID has the form 'S000nnn' while INSTRUMENT has the form 'NNN'
 #GRAPE_PSWS_TOKEN="0a1b2c3d4e5f6g7h8i9j0k"          ### This value is the "token" created for that user account by the PSWS server.  It is a very long string with 0-9 and a-z characters in it
                                                     ### Together GRAPE_PSWS_ID + GRAPE_PSWS_PASSWORD are the user+password used to authenticate rsync access to  WD1/grape.wsprdaemon.org
-##### After those variables are defined, the WD user must register this server with the GRAPE server by executing 'wdg p'.  This command needs to be run successfully only once after which automatic uploads
-##### to the GRAPE server are enabled.
-
+##### After those variables are defined, the WD user must register this server with the GRAPE server by executing 'wdg p'.  This command needs to be run successfully only once after which automatic uploads to the GRAPE server are enabled.
 
 The token is actually the ssh password to your account on the PSWS server.
-When GRAPE_PSWS_ID=.... is set in your WD.conf file, you will be prompted for a password by ssh-copyid when it tries to load your public key on your account at the PSS server.  Copy and past the token as your response to ssh-copyid
+When GRAPE_PSWS_ID=.... is set in your WD.conf file, you will be prompted for a password by ssh-copyid when it tries to load your public key on your account at the PSS server. Copy and past the token as your response to ssh-copyid
 
 Source : https://groups.io/g/wsprdaemon/message/3319 Rob Robinett
 Source : https://github.com/rrobinett/wsprdaemon/blob/master/wd_template.conf
