@@ -8,7 +8,7 @@ Rasperry Pi Device => "NO FILTERING"
 Operating System   => Use custom => browse to the Ubuntu image file you have downloaded to your PC
 Storage            => the thumb drive
 
-You will then insert the USB thumb drive into your host and boot from that drive.  Frequently you will need to press the <DEL> key or a <Fx> function key immediately after power-up in order to instruct the BIOS of the server to boot from the thumb drive.
+You will then insert the USB thumb drive into your host and boot from that drive.  Frequently you will need to press the <DEL> key or a function key (e.g. F7) immediately after power-up in order to instruct the BIOS of the server to boot from the thumb drive.
 
 I suggest that you create a user 'wsprdaemon' with sudo privileges after installation is complete.
 
