@@ -1,6 +1,6 @@
 For less than $300, I have found the Beelink SER 5 miniPC to be a good choice for WD RX888 sites.
 
-However the best models and their prices vary somewhat from day to day.  For example, several weeks ago I purchased a 16 GB/ 6 core SER 5 5560U for $219, while today that model is offered for $259.  So today (9/17/24) for $270 (after coupon) I would purchase the 16GB / 8 core 5800H offered at: https://www.amazon.com/Beelink-SER5-Computer-Graphics-Support/dp/B0D6G965BC
+However the best models and their prices vary somewhat from day to day.  For example, several weeks ago I purchased a 16 GB/ 6 core SER 5 5560U for $219, while today that model is offered for $259.  So today (9/17/24) for $270 (after coupon) I would purchase the 16GB / 8 core 5800H offered at: https://www.amazon.com/Beelink-SER5-Computer-Graphics-Support/dp/B0D6G965BC .
 Be careful when searching for Beelink computers on Amazon as some of them like the 5800U are offered by the Amazon Beelink store at several different prices with no discernible differences among them.
 I have 6 of the 5560Us running at KPH and KFS, some for up to 1 year, and have experienced no hardware failures.
 
